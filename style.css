@@ -1,0 +1,329 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --color-bg: #faf9f7;
+  --color-text: #1a1a1a;
+  --color-accent: #b8860b;
+  --color-accent-light: #f5e6c8;
+  --color-muted: #6b6b6b;
+  --color-border: #e0ddd8;
+  --color-white: #ffffff;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', -apple-system, sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  color: var(--color-white);
+  text-align: center;
+  padding: 80px 20px 60px;
+}
+
+.hero h1 {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  margin-bottom: 12px;
+}
+
+.tagline {
+  font-size: 1.15rem;
+  font-weight: 300;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+/* Container */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 24px 60px;
+}
+
+/* Headshots */
+.headshots {
+  margin-top: -30px;
+  margin-bottom: 40px;
+}
+
+.headshot-gallery {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+}
+
+.headshot-gallery img {
+  width: 260px;
+  height: 340px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 12px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+  border: 4px solid var(--color-white);
+}
+
+/* Info Bar */
+.info-bar {
+  background: var(--color-white);
+  border-radius: 12px;
+  padding: 32px;
+  margin-bottom: 40px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  text-align: center;
+}
+
+.info-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.info-item .label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-muted);
+  font-weight: 500;
+}
+
+.info-item .value {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.representation {
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
+  margin-bottom: 12px;
+}
+
+.representation p {
+  margin-bottom: 2px;
+  font-size: 0.95rem;
+}
+
+.socials {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding-top: 12px;
+}
+
+.socials a {
+  color: var(--color-accent);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.socials a:hover {
+  opacity: 0.7;
+}
+
+/* Resume Sections */
+.resume-section {
+  margin-bottom: 36px;
+}
+
+.resume-section h2 {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--color-text);
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--color-accent);
+  margin-bottom: 20px;
+}
+
+.resume-section h3 {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-accent);
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+/* Credits (Theatre, Film, Concerts) */
+.credits {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.credit-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.5fr;
+  gap: 16px;
+  padding: 12px 16px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.credit-row:nth-child(odd) {
+  background: var(--color-white);
+}
+
+.credit-row:hover {
+  background: var(--color-accent-light);
+}
+
+.credit-row .show {
+  font-weight: 600;
+}
+
+.credit-row .role {
+  color: var(--color-muted);
+  font-style: italic;
+}
+
+.credit-row .venue {
+  font-size: 0.9rem;
+  text-align: right;
+}
+
+.credit-row .venue em {
+  color: var(--color-muted);
+}
+
+/* Training */
+.training-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.training-row {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 16px;
+  padding: 10px 16px;
+  border-radius: 6px;
+}
+
+.training-row:nth-child(odd) {
+  background: var(--color-white);
+}
+
+.training-row .school {
+  font-weight: 500;
+}
+
+.training-row .location {
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.training-row .dates {
+  text-align: right;
+  font-size: 0.9rem;
+  color: var(--color-muted);
+}
+
+/* Skills & Honors */
+.skills-honors {
+  background: var(--color-white);
+  padding: 24px;
+  border-radius: 10px;
+}
+
+.skills-honors .subsection {
+  margin-bottom: 16px;
+}
+
+.skills-honors .subsection:last-child {
+  margin-bottom: 0;
+}
+
+.skills-honors p {
+  font-size: 0.95rem;
+  color: var(--color-muted);
+}
+
+.skills-honors ul {
+  list-style: none;
+  padding: 0;
+}
+
+.skills-honors ul li {
+  padding: 6px 0;
+  font-size: 0.95rem;
+  position: relative;
+  padding-left: 18px;
+}
+
+.skills-honors ul li::before {
+  content: "\2605";
+  position: absolute;
+  left: 0;
+  color: var(--color-accent);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 32px 20px;
+  color: var(--color-muted);
+  font-size: 0.85rem;
+  border-top: 1px solid var(--color-border);
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .hero h1 {
+    font-size: 2.4rem;
+  }
+
+  .headshot-gallery {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .headshot-gallery img {
+    width: 220px;
+    height: 290px;
+  }
+
+  .credit-row,
+  .training-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .credit-row .venue,
+  .training-row .dates {
+    text-align: left;
+  }
+
+  .info-grid {
+    gap: 20px;
+  }
+}
